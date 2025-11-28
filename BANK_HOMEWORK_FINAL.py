@@ -61,7 +61,7 @@ class Account:
 
     def charge(self, amount):
         """
-        Charge (withdraw) money from the account.
+        Charge / withdraw money from the account.
 
         Validation:
         - amount must be > 0
