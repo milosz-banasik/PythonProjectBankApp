@@ -1,0 +1,65 @@
+# Python cache / compiled files
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# Byte-compiled / optimized / DLL files
+*.dll
+*.dylib
+
+
+# Virtual environments
+
+.venv/
+venv/
+ENV/
+env/
+
+
+# IDE / Editor files
+
+
+
+.idea/
+
+
+
+
+.ipynb_checkpoints/
+
+
+.local_history/
+
+
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+
+*.log
+
+
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Environments / credentials
+.env
+*.env
+
+# Cache
+.cache/
